@@ -1,0 +1,47 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Monthly SIP Amount -->
+    <EditText
+        android:id="@+id/etSIPAmount"
+        android:hint="Monthly SIP Amount"
+        android:inputType="numberDecimal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <!-- Expected Rate of Return (%) -->
+    <EditText
+        android:id="@+id/etSIPRate"
+        android:hint="Expected Rate of Return (%)"
+        android:inputType="numberDecimal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <!-- Investment Period in Years -->
+    <EditText
+        android:id="@+id/etSIPTenure"
+        android:hint="Investment Period (years)"
+        android:inputType="numberDecimal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <!-- Calculate Button -->
+    <Button
+        android:id="@+id/btnCalculateSIP"
+        android:text="Calculate SIP"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"/>
+
+    <!-- Result -->
+    <TextView
+        android:id="@+id/tvSIPResult"
+        android:text="Maturity Value: "
+        android:textSize="16sp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"/>
+</LinearLayout>

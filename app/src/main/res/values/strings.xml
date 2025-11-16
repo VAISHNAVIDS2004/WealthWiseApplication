@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">WealthWiseApplication</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="select_investment_type">Select Investment Type</string>
+    <string-array name="investment_types">
+        <item>FD</item>
+        <item>SIP</item>
+        <item>Lumpsum</item>
+        <item>Savings</item>
+    </string-array>
+
+</resources>
